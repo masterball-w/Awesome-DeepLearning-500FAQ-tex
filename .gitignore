@@ -1,0 +1,35 @@
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.nav
+*.snm
+*.vrb
+*.idx
+*.ilg
+*.ind
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+_tmp_*
+check_sizes.ps1
+replace_pdf.ps1
+cleanup.ps1
+run_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
