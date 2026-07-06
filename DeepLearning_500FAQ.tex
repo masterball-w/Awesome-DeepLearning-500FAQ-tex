@@ -176,7 +176,7 @@ $\displaystyle \Vert\vec{x}\Vert_{+\infty}=\max{|{x_i}|}$
 \end{itemize}
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle L_p=\Vert\vec{x}\Vert_p=\sqrt[p]{\sum_{i=1}^{N}|{x_i}|^p}$
+$\displaystyle L_p=\Vert\vec{x}\Vert_p=\sqrt{[}p]{\sum_{i=1}^{N}|{x_i}|^p}$
 \end{adjustbox}
 
 
@@ -239,7 +239,7 @@ $\displaystyle \Vert A\Vert_F=\sqrt{(\sum_{i=1}^m\sum_{j=1}^n{| a_{ij}|}^2)}$
 \end{itemize}
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle \Vert A\Vert_p=\sqrt[p]{(\sum_{i=1}^m\sum_{j=1}^n{| a_{ij}|}^p)}$
+$\displaystyle \Vert A\Vert_p=\sqrt{[}p]{(\sum_{i=1}^m\sum_{j=1}^n{| a_{ij}|}^p)}$
 \end{adjustbox}
 
 
@@ -483,8 +483,8 @@ PMF 可以同时作用于多个随机变量，即联合概率分布(joint probab
 
 \begin{itemize}
 \item $P$的定义域必须是的所有可能状态的集合
-\item $∀x∈$x, $0 \leq P(x) \leq 1$.
-\item $∑_{x∈X} P(x)=1$. 我们把这一条性质称之为 归一化的(normalized)
+\item $\forall x\in$x, $0 \leq P(x) \leq 1$.
+\item $\sum_{x\in X} P(x)=1$. 我们把这一条性质称之为 归一化的(normalized)
 \end{itemize}
 
 \subsection{1.4.5 连续型随机变量和概率密度函数}
@@ -494,8 +494,8 @@ PMF 可以同时作用于多个随机变量，即联合概率分布(joint probab
 
 \begin{itemize}
 \item $p$的定义域必须是 xx 的所有可能状态的集合。
-\item $∀x∈X,p(x)≥0$. 注意，我们并不要求$ p(x)≤1$，因为此处 $p(x)$不是表示的对应此状态具体的概率，而是概率的一个相对大小(密度)。具体的概率，需要积分去求。
-\item $∫p(x)dx=1$, 积分下来，总和还是1，概率之和还是1.
+\item $\forall x\in X,p(x)\geq0$. 注意，我们并不要求$ p(x)≤1$，因为此处 $p(x)$不是表示的对应此状态具体的概率，而是概率的一个相对大小(密度)。具体的概率，需要积分去求。
+\item $\int p(x)dx=1$, 积分下来，总和还是1，概率之和还是1.
 \end{itemize}
 
 注：PDF$p(x)$并没有直接对特定的状态给出概率，给出的是密度，相对的，它给出了落在面积为 $δx$的无线小的区域内的概率为$ p(x)δx$. 由此，我们无法求得具体某个状态的概率，我们可以求得的是 某个状态 $x$ 落在 某个区间$[a,b]$内的概率为$ \int_{a}^{b}p(x)dx$.
@@ -639,14 +639,14 @@ $Z$
 \textbf{Bernoulli分布}是单个二值随机变量分布, 单参数$\phi$∈[0,1]控制,$\phi$给出随机变量等于1的概率. 主要性质有:
 
 \begin{align*}
-P(x=1) \&= \phi \\
-P(x=0) \&= 1-\phi  \\
-P(x=x) \&= \phi\^{}x(1-\phi)\^{}{1-x} \\
+P(x=1) &= \phi \\
+P(x=0) &= 1-\phi  \\
+P(x=x) &= \phi^x(1-\phi)^{1-x} \\
 \end{align*}
 其期望和方差为：
 \begin{align*}
-E\_x[x] \&= \phi \\
-Var\_x(x) \&= \phi{(1-\phi)}
+E_x[x] &= \phi \\
+Var_x(x) &= \phi{(1-\phi)}
 \end{align*}
 \textbf{Multinoulli分布}
 也叫
@@ -708,7 +708,7 @@ $\displaystyle N(x;\mu,\beta^{-1})=\sqrt{\frac{\beta}{2\pi}}exp\left(-\frac{1}{2
 \end{adjustbox}
 
 
-其中，$\beta=\frac{1}{\sigma^2}$通过参数$\beta∈（0，\infty）$来控制分布精度。
+其中，$\beta=\frac{1}{\sigma^2}$通过参数$\beta\in（0，\infty）$来控制分布精度。
 
 
 \subsection{1.5.3 何时采用正态分布}
@@ -3566,8 +3566,8 @@ d, 当满足一定条件时，原始问题与对偶问题的解是完全等价�
 假设优化目标为
 
 \begin{align}
-\&\min\_{\boldsymbol{w}, b}\frac{1}{2}||\boldsymbol{w}||\^{}2\\
-\&s.t. y\_i(\boldsymbol{w}\^{}T\boldsymbol{x}\_i+b)\geqslant 1, i=1,2,\cdots,m.\\
+&\min_{\boldsymbol{w}, b}\frac{1}{2}||\boldsymbol{w}||^2\\
+&s.t. y_i(\boldsymbol{w}^T\boldsymbol{x}_i+b)\geqslant 1, i=1,2,\cdots,m.\\
 \end{align}  
 \textbf{step 1}
 . 转化问题：
@@ -4017,8 +4017,8 @@ $c_{i}$
 首先，估计类先验概率$P(c_j)$，有
 
 \begin{align} 
-\&P(\text{好瓜}=\text{是})=\frac{8}{17}=0.471 \newline 
-\&P(\text{好瓜}=\text{否})=\frac{9}{17}=0.529 
+&P(\text{好瓜}=\text{是})=\frac{8}{17}=0.471 \newline 
+&P(\text{好瓜}=\text{否})=\frac{9}{17}=0.529 
 \end{align}
 然后，为每个属性估计条件概率（这里，对于连续属性，假定它们服从正态分布）
 
@@ -4121,10 +4121,10 @@ $\displaystyle \begin{gathered}
 于是有
 
 \begin{align} 
-P(\&\text{好瓜}=\text{是})\times P\_{\text{青绿}|\text{是}} \times P\_{\text{蜷缩}|\text{是}} \times P\_{\text{浊响}|\text{是}} \times P\_{\text{清晰}|\text{是}} \times P\_{\text{凹陷}|\text{是}}\newline 
-\&\times P\_{\text{硬滑}|\text{是}} \times p\_{\text{密度：}0.697|\text{是}} \times p\_{\text{含糖：}0.460|\text{是}} \approx 0.063 \newline\newline 
-P(\&\text{好瓜}=\text{否})\times P\_{\text{青绿}|\text{否}} \times P\_{\text{蜷缩}|\text{否}} \times P\_{\text{浊响}|\text{否}} \times P\_{\text{清晰}|\text{否}} \times P\_{\text{凹陷}|\text{否}}\newline 
-\&\times P\_{\text{硬滑}|\text{否}} \times p\_{\text{密度：}0.697|\text{否}} \times p\_{\text{含糖：}0.460|\text{否}} \approx 6.80\times 10\^{}{-5} 
+P(&\text{好瓜}=\text{是})\times P_{\text{青绿}|\text{是}} \times P_{\text{蜷缩}|\text{是}} \times P_{\text{浊响}|\text{是}} \times P_{\text{清晰}|\text{是}} \times P_{\text{凹陷}|\text{是}}\newline 
+&\times P_{\text{硬滑}|\text{是}} \times p_{\text{密度：}0.697|\text{是}} \times p_{\text{含糖：}0.460|\text{是}} \approx 0.063 \newline\newline 
+P(&\text{好瓜}=\text{否})\times P_{\text{青绿}|\text{否}} \times P_{\text{蜷缩}|\text{否}} \times P_{\text{浊响}|\text{否}} \times P_{\text{清晰}|\text{否}} \times P_{\text{凹陷}|\text{否}}\newline 
+&\times P_{\text{硬滑}|\text{否}} \times p_{\text{密度：}0.697|\text{否}} \times p_{\text{含糖：}0.460|\text{否}} \approx 6.80\times 10^{-5} 
 \end{align}
 
 由于$0.063>6.80\times 10^{-5}$，因此，朴素贝叶斯分类器将测试样本“测1”判别为“好瓜”。
@@ -4198,7 +4198,7 @@ $\displaystyle \theta =\arg\max_\theta\sum\limits_{i=1}^m logP(x^{(i)};\theta) =
 由于上式不能直接求出
 $\theta$
 ，采用缩放技巧：
-\begin{align} \sum\limits\_{i=1}\^{}m log\sum\limits\_{z\^{}{(i)}}P(x\^{}{(i)}, z\^{}{(i)};\theta)   \& = \sum\limits\_{i=1}\^{}m log\sum\limits\_{z\^{}{(i)}}Q\_i(z\^{}{(i)})\frac{P(x\^{}{(i)}, z\^{}{(i)};\theta)}{Q\_i(z\^{}{(i)})} \\ \& \geqslant  \sum\limits\_{i=1}\^{}m \sum\limits\_{z\^{}{(i)}}Q\_i(z\^{}{(i)})log\frac{P(x\^{}{(i)}, z\^{}{(i)};\theta)}{Q\_i(z\^{}{(i)})} \end{align}   
+\begin{align} \sum\limits_{i=1}^m log\sum\limits_{z^{(i)}}P(x^{(i)}, z^{(i)};\theta)   & = \sum\limits_{i=1}^m log\sum\limits_{z^{(i)}}Q_i(z^{(i)})\frac{P(x^{(i)}, z^{(i)};\theta)}{Q_i(z^{(i)})} \\ & \geqslant  \sum\limits_{i=1}^m \sum\limits_{z^{(i)}}Q_i(z^{(i)})log\frac{P(x^{(i)}, z^{(i)};\theta)}{Q_i(z^{(i)})} \end{align}   
 上式用到了Jensen不等式：
 
 \begin{adjustbox}{max width=\textwidth,center}
@@ -5541,7 +5541,7 @@ softmax 直白来说就是将原来输出是 $ 3,1,-3 $ 通过 softmax 函数一
 综上所述，交叉熵是⾮负的，在神经元达到很好的正确率的时候会接近 0。这些其实就是我们想要的代价函数的特性。其实这些特性也是⼆次代价函数具备的。所以，交叉熵就是很好的选择了。但是交叉熵代价函数有⼀个⽐⼆次代价函数更好的特性就是它避免了学习速度下降的问题。为了弄清楚这个情况，我们来算算交叉熵函数关于权重的偏导数。我们将$a={\varsigma}(z)$代⼊到 公式中应⽤两次链式法则，得到：
 
 
-\begin{eqnarray}\frac{\partial C}{\partial w\_{j}}\&=\&-\frac{1}{n}\sum \frac{\partial }{\partial w\_{j}}[ylna+(1-y)ln(1-a)]\\\&=\&-\frac{1}{n}\sum \frac{\partial }{\partial a}[ylna+(1-y)ln(1-a)]*\frac{\partial a}{\partial w\_{j}}\\\&=\&-\frac{1}{n}\sum (\frac{y}{a}-\frac{1-y}{1-a})*\frac{\partial a}{\partial w\_{j}}\\\&=\&-\frac{1}{n}\sum (\frac{y}{\varsigma(z)}-\frac{1-y}{1-\varsigma(z)})\frac{\partial \varsigma(z)}{\partial w\_{j}}\\\&=\&-\frac{1}{n}\sum (\frac{y}{\varsigma(z)}-\frac{1-y}{1-\varsigma(z)}){\varsigma}'(z)x\_{j}\end{eqnarray}
+\begin{eqnarray}\frac{\partial C}{\partial w_{j}}&=&-\frac{1}{n}\sum \frac{\partial }{\partial w_{j}}[ylna+(1-y)ln(1-a)]\\&=&-\frac{1}{n}\sum \frac{\partial }{\partial a}[ylna+(1-y)ln(1-a)]*\frac{\partial a}{\partial w_{j}}\\&=&-\frac{1}{n}\sum (\frac{y}{a}-\frac{1-y}{1-a})*\frac{\partial a}{\partial w_{j}}\\&=&-\frac{1}{n}\sum (\frac{y}{\varsigma(z)}-\frac{1-y}{1-\varsigma(z)})\frac{\partial \varsigma(z)}{\partial w_{j}}\\&=&-\frac{1}{n}\sum (\frac{y}{\varsigma(z)}-\frac{1-y}{1-\varsigma(z)}){\varsigma}'(z)x_{j}\end{eqnarray}
 
 
 根据$\varsigma(z)=\frac{1}{1+e^{-z}}$ 的定义，和⼀些运算，我们可以得到 ${\varsigma}'(z)=\varsigma(z)(1-\varsigma(z))$。化简后可得： $\frac{\partial C}{\partial w_{j}}=\frac{1}{n}\sum x_{j}({\varsigma}(z)-y)$ 这是⼀个优美的公式。它告诉我们权重学习的速度受到$\varsigma(z)-y$，也就是输出中的误差的控制。更⼤的误差，更快的学习速度。这是我们直觉上期待的结果。特别地，这个代价函数还避免了像在⼆次代价函数中类似⽅程中${\varsigma}'(z)$导致的学习缓慢。当我们使⽤交叉熵的时候，${\varsigma}'(z)$被约掉了，所以我们不再需要关⼼它是不是变得很⼩。这种约除就是交叉熵带来的特效。实际上，这也并不是⾮常奇迹的事情。我们在后⾯可以看到，交叉熵其实只是满⾜这种特性的⼀种选择罢了。
@@ -5568,7 +5568,7 @@ softmax 直白来说就是将原来输出是 $ 3,1,-3 $ 通过 softmax 函数一
 \textbf{（贡献者：李世轩－加州大学伯克利分校）}
 
 
-在计算机视觉任务中, 由于其简易性, 良好的表现, 与对分类任务的概率性理解, Cross Entropy Loss (交叉熵代价) + Softmax 组合被广泛应用于以分类任务为代表的任务中. 在此应用下, 我们可将其学习过程进一步理解为: 更相似(同类/同物体)的图像在特征域中拥有“更近的距离”, 相反则”距离更远“. 换而言之, 我们可以进一步理解为其学习了一种低类内距离(Intra-class Distance)与高类间距离(Inter-class Distance)的特征判别模型. 在此Center Loss则可以高效的计算出这种具判别性的特征. 不同于传统的Softmax Loss, Center Loss通过学习“特征中心”从而最小化其类内距离. 其表达形式如下: $L_{C} = \frac{1}{2}\sum^{m}_{i=1}||x_{i}-c_{y_{i}}||^{2}_{2}$ 其中$x_{i}$表示FCN(全连接层)之前的特征, $c_{y_{i}}$表示第$y_{i} $个类别的特征中心, $m$表示mini-batch的大小. 我们很清楚的看到$L_{C}$的终极目标为最小化每个特征与其特征中心的方差, 即最小化类内距离. 其迭代公式为: $\frac{\partial L_{C}}{\partial x_{i}}=x_{i}-c_{y_{i}}$ $\Delta{c_{j}} = \frac{\sum^{m}_{i=1}\delta(y_{i}=j)\cdot(c_{j}-x_{i})}{1+\sum^{m}_{i=1}\delta(y_{i}=j)}$ 其中$\delta(condition)=\left\{ \begin{array}{rcl} 1 & & {condition\ is\ True}\\ 0 & & {otherwise}\\ \end{array} \right.$ 结合Softmax, 我们可以搭配二者使用, 适当平衡这两种监督信号. 在Softmax拉开类间距离的同时, 利用Center Loss最小化类内距离. 例如: \begin{eqnarray}L \& = \& L\_{S} + \lambda L\_{C} \\ \&=\& -\sum\^{}{m}\_{i=1}log\frac{e\^{}{W\_{y}\^{}{T}x\_{i}+b\_{y\_{i}}}}{\sum\^{}{m}\_{i=1}e\^{}{W\^{}{T}\_{j}x\_{i}+b\_{j}}} + \frac{\lambda}{2}\sum\^{}{m}\_{i=1}||x\_{i}-c\_{y\_{i}}||\^{}{2}\_{2}\\ \end{eqnarray}
+在计算机视觉任务中, 由于其简易性, 良好的表现, 与对分类任务的概率性理解, Cross Entropy Loss (交叉熵代价) + Softmax 组合被广泛应用于以分类任务为代表的任务中. 在此应用下, 我们可将其学习过程进一步理解为: 更相似(同类/同物体)的图像在特征域中拥有“更近的距离”, 相反则”距离更远“. 换而言之, 我们可以进一步理解为其学习了一种低类内距离(Intra-class Distance)与高类间距离(Inter-class Distance)的特征判别模型. 在此Center Loss则可以高效的计算出这种具判别性的特征. 不同于传统的Softmax Loss, Center Loss通过学习“特征中心”从而最小化其类内距离. 其表达形式如下: $L_{C} = \frac{1}{2}\sum^{m}_{i=1}||x_{i}-c_{y_{i}}||^{2}_{2}$ 其中$x_{i}$表示FCN(全连接层)之前的特征, $c_{y_{i}}$表示第$y_{i} $个类别的特征中心, $m$表示mini-batch的大小. 我们很清楚的看到$L_{C}$的终极目标为最小化每个特征与其特征中心的方差, 即最小化类内距离. 其迭代公式为: $\frac{\partial L_{C}}{\partial x_{i}}=x_{i}-c_{y_{i}}$ $\Delta{c_{j}} = \frac{\sum^{m}_{i=1}\delta(y_{i}=j)\cdot(c_{j}-x_{i})}{1+\sum^{m}_{i=1}\delta(y_{i}=j)}$ 其中$\delta(condition)=\left\{ \begin{array}{rcl} 1 & & {condition\ is\ True}\\ 0 & & {otherwise}\\ \end{array} \right.$ 结合Softmax, 我们可以搭配二者使用, 适当平衡这两种监督信号. 在Softmax拉开类间距离的同时, 利用Center Loss最小化类内距离. 例如: \begin{eqnarray}L & = & L_{S} + \lambda L_{C} \\ &=& -\sum^{m}_{i=1}log\frac{e^{W_{y}^{T}x_{i}+b_{y_{i}}}}{\sum^{m}_{i=1}e^{W^{T}_{j}x_{i}+b_{j}}} + \frac{\lambda}{2}\sum^{m}_{i=1}||x_{i}-c_{y_{i}}||^{2}_{2}\\ \end{eqnarray}
 
 
 即便如此, Center Loss仍有它的不足之处: 其特征中心为存储在网络模型之外的额外参数, 不能与模型参数一同优化. 这些额外参数将与记录每一步特征变化的自动回归均值估计(autoregressive mean estimator)进行更迭. 当需要学习的类别数量较大时, mini-batch可能无力提供足够的样本进行均值估计. 若此Center Loss将需要平衡两种监督损失来以确定更迭, 其过程需要一个对平衡超参数的搜索过程, 使得其择值消耗昂贵.
@@ -7215,7 +7215,7 @@ image
 \section{5.10 卷积核是否一定越大越好？}
 
 
-在早期的卷积神经网络中（如LeNet-5、AlexNet），用到了一些较大的卷积核（$11\times11$和$5\times 5$），受限于当时的计算能力和模型结构的设计，无法将网络叠加得很深，因此卷积网络中的卷积层需要设置较大的卷积核以获取更大的感受域。但是这种大卷积核反而会导致计算量大幅增加，不利于训练更深层的模型，相应的计算性能也会降低。后来的卷积神经网络（VGG、GoogLeNet等），发现通过堆叠2个$3\times 3$卷积核可以获得与$5\times 5$卷积核相同的感受视野，同时参数量会更少（$3×3×2+1$ < $ 5×5×1+1$），$3\times 3$卷积核被广泛应用在许多卷积神经网络中。因此可以认为，在大多数情况下通过堆叠较小的卷积核比直接采用单个更大的卷积核会更加有效。
+在早期的卷积神经网络中（如LeNet-5、AlexNet），用到了一些较大的卷积核（$11\times11$和$5\times 5$），受限于当时的计算能力和模型结构的设计，无法将网络叠加得很深，因此卷积网络中的卷积层需要设置较大的卷积核以获取更大的感受域。但是这种大卷积核反而会导致计算量大幅增加，不利于训练更深层的模型，相应的计算性能也会降低。后来的卷积神经网络（VGG、GoogLeNet等），发现通过堆叠2个$3\times 3$卷积核可以获得与$5\times 5$卷积核相同的感受视野，同时参数量会更少（$3\times3\times2+1$ < $ 5×5×1+1$），$3\times 3$卷积核被广泛应用在许多卷积神经网络中。因此可以认为，在大多数情况下通过堆叠较小的卷积核比直接采用单个更大的卷积核会更加有效。
 
 
 但是，这并不是表示更大的卷积核就没有作用，在某些领域应用卷积神经网络时仍然可以采用较大的卷积核。譬如在自然语言处理领域，由于文本内容不像图像数据可以对特征进行很深层的抽象，往往在该领域的特征提取只需要较浅层的神经网络即可。在将卷积神经网络应用在自然语言处理领域时，通常都是较为浅层的卷积层组成，但是文本特征有时又需要有较广的感受域让模型能够组合更多的特征（如词组和字符），此时直接采用较大的卷积核将是更好的选择。
@@ -7227,7 +7227,7 @@ image
 \section{5.11 每层卷积是否只能用一种尺寸的卷积核？}
 
 
-经典的神经网络一般都属于层叠式网络，每层仅用一个尺寸的卷积核，如VGG结构中使用了大量的$3×3$卷积层。事实上，同一层特征图可以分别使用多个不同尺寸的卷积核，以获得不同尺度的特征，再把这些特征结合起来，得到的特征往往比使用单一卷积核的要好，如GoogLeNet、Inception系列的网络，均是每层使用了多个卷积核结构。如图5.3所示，输入的特征在同一层分别经过$1×1$、$3×3$和$5×5$三种不同尺寸的卷积核，再将分别得到的特征进行整合，得到的新特征可以看作不同感受域提取的特征组合，相比于单一卷积核会有更强的表达能力。
+经典的神经网络一般都属于层叠式网络，每层仅用一个尺寸的卷积核，如VGG结构中使用了大量的$3\times3$卷积层。事实上，同一层特征图可以分别使用多个不同尺寸的卷积核，以获得不同尺度的特征，再把这些特征结合起来，得到的特征往往比使用单一卷积核的要好，如GoogLeNet、Inception系列的网络，均是每层使用了多个卷积核结构。如图5.3所示，输入的特征在同一层分别经过$1\times1$、$3\times3$和$5\times5$三种不同尺寸的卷积核，再将分别得到的特征进行整合，得到的新特征可以看作不同感受域提取的特征组合，相比于单一卷积核会有更强的表达能力。
 
 \begin{figure}[H]
 \centering
@@ -7272,7 +7272,7 @@ image
 \end{figure}
 image
 
-我们首先对每一个通道进行各自的卷积操作，有多少个通道就有多少个过滤器。得到新的通道特征矩阵之后，再对这批新通道特征进行标准的$1×1$跨通道卷积操作。
+我们首先对每一个通道进行各自的卷积操作，有多少个通道就有多少个过滤器。得到新的通道特征矩阵之后，再对这批新通道特征进行标准的$1\times1$跨通道卷积操作。
 
 
 \section{5.14 采用宽卷积的好处有什么？}
@@ -10797,7 +10797,7 @@ $\displaystyle （x-{x_nw}/{s_n},y-{y_nh}/{s_n},{w}/{s_n},{h}/{s_n}）$
 \end{adjustbox}
 
 这项工作中，我们有
-$N=5×3×3=45$
+$N=5\times3\times3=45$
 种模式。偏移向量三个参数包括以下值：
 
 \begin{adjustbox}{max width=\textwidth,center}
@@ -14905,11 +14905,11 @@ $\displaystyle E((g(x)−f(x))2)$
 
 这里假设不考虑噪声，g来代表预测值，f代表真实值，g¯=E(g)代表算法的期望预测，则有如下表达：
 \begin{align}
-E(g-f)\^{}2\&=E(g\^{}2-2gf+f\^{}2)
-\\\&=E(g\^{}2)-\bar g\^{}2+(\bar g-f)\^{}2
-\\\&=E(g\^{}2)-2\bar g\^{}2+\bar g\^{}2+(\bar g-f)\^{}2
-\\\&=E(g\^{}2-2g\bar g\^{}2+\bar g\^{}2)+(\bar g-f)\^{}2
-\\\&=\underbrace{E(g-\bar g)\^{}2}\_{var(x)}+\underbrace{(\bar g-f)\^{}2}\_{bias\^{}2(x)}
+E(g-f)^2&=E(g^2-2gf+f^2)
+\\&=E(g^2)-\bar g^2+(\bar g-f)^2
+\\&=E(g^2)-2\bar g^2+\bar g^2+(\bar g-f)^2
+\\&=E(g^2-2g\bar g^2+\bar g^2)+(\bar g-f)^2
+\\&=\underbrace{E(g-\bar g)^2}_{var(x)}+\underbrace{(\bar g-f)^2}_{bias^2(x)}
 \end{align}
 有上述公式可知，方差描述是理论期望和预测值之间的关系，这里的理论期望通常是指所有适用于模型的各种不同分布类型的数据集；偏差描述为真实值和预测值之间的关系，这里的真实值通常指某一个特定分布的数据集合。
 
@@ -19676,7 +19676,7 @@ $\displaystyle p(S)=p(w1w2...wn)=p(w1)p(w2|w1)...p(wn|wn1...w2w1)$
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle p(w1⋯wn)=∏p(wi∣wi−1⋯w1)≈∏p(wi∣wi−1⋯wi−N+1)$
+$\displaystyle p(w1\cdots wn)=\prod p(wi∣wi−1\cdots w1)\approx\prod p(wi∣wi−1\cdots wi−N+1)$
 \end{adjustbox}
 
 如果一个词的出现仅依赖于它前面出现的一个词，那么我们就称之为
@@ -19687,7 +19687,7 @@ N-gram的
 $N$
 可以取很高，然而现实中一般 bi-gram 和 tri-gram 就够用了。
 
-那么，如何计算其中的每一项条件概率 $p(wn∣wn−1⋯w2w1)$答案是\textbf{极大似然估计（Maximum Likelihood Estimation，MLE）}，即数频数：
+那么，如何计算其中的每一项条件概率 $p(wn∣wn−1\cdots w2w1)$答案是\textbf{极大似然估计（Maximum Likelihood Estimation，MLE）}，即数频数：
 
 
 \begin{adjustbox}{max width=\textwidth,center}

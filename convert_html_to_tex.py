@@ -83,6 +83,96 @@ def _wrap_chinese_in_text(formula):
     return re.sub(r'([\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]+)', r'\\text{\1}', formula)
 
 
+def _replace_unicode_math_symbols(formula):
+    """
+    将公式中的Unicode数学符号替换为对应的LaTeX命令。
+    这些符号在xelatex数学模式中可能无法正确显示。
+    """
+    replacements = {
+        '\u2208': r'\in',          # ∈
+        '\u2209': r'\notin',        # ∉
+        '\u2200': r'\forall',       # ∀
+        '\u2203': r'\exists',       # ∃
+        '\u2204': r'\nexists',      # ∄
+        '\u2211': r'\sum',          # ∑
+        '\u220f': r'\prod',         # ∏
+        '\u222b': r'\int',          # ∫
+        '\u222c': r'\iint',         # ∬
+        '\u222d': r'\iiint',        # ∭
+        '\u222e': r'\oint',         # ∮
+        '\u2264': r'\leq',          # ≤
+        '\u2265': r'\geq',          # ≥
+        '\u2260': r'\neq',          # ≠
+        '\u2261': r'\equiv',        # ≡
+        '\u2262': r'\nequiv',       # ≢
+        '\u2263': r'\equiv',        # ≣
+        '\u2192': r'\to',           # →
+        '\u2190': r'\leftarrow',    # ←
+        '\u2194': r'\leftrightarrow', # ↔
+        '\u21d2': r'\Rightarrow',   # ⇒
+        '\u21d0': r'\Leftarrow',    # ⇐
+        '\u21d4': r'\Leftrightarrow', # ⇔
+        '\u00b1': r'\pm',           # ±
+        '\u2213': r'\mp',           # ∓
+        '\u00d7': r'\times',        # ×
+        '\u00f7': r'\div',          # ÷
+        '\u22c5': r'\cdot',         # ⋅
+        '\u221e': r'\infty',        # ∞
+        '\u2202': r'\partial',      # ∂
+        '\u2207': r'\nabla',        # ∇
+        '\u221a': r'\sqrt',         # √ (需要特殊处理，后接{}
+        '\u222a': r'\cup',          # ∪
+        '\u2229': r'\cap',          # ∩
+        '\u2282': r'\subset',       # ⊂
+        '\u2283': r'\supset',       # ⊃
+        '\u2286': r'\subseteq',     # ⊆
+        '\u2287': r'\supseteq',     # ⊇
+        '\u2205': r'\emptyset',     # ∅
+        '\u2227': r'\wedge',        # ∧
+        '\u2228': r'\vee',          # ∨
+        '\u00ac': r'\neg',          # ¬
+        '\u27e8': r'\langle',       # ⟨
+        '\u27e9': r'\rangle',       # ⟩
+        '\u22ef': r'\cdots',        # ⋯
+        '\u22ee': r'\vdots',        # ⋮
+        '\u22f1': r'\ddots',        # ⋱
+        '\u2234': r'\therefore',    # ∴
+        '\u2235': r'\because',      # ∵
+        '\u2248': r'\approx',       # ≈
+        '\u2243': r'\simeq',        # ≃
+        '\u223c': r'\sim',          # ∼
+        '\u224d': r'\cong',         # ≍
+        '\u2259': r'\hat',          # ≙ (近似)
+        '\u2295': r'\oplus',        # ⊕
+        '\u2296': r'\ominus',       # ⊖
+        '\u2297': r'\otimes',       # ⊗
+        '\u2298': r'\oslash',       # ⊘
+        '\u2299': r'\odot',         # ⊙
+        '\u25a0': r'\blacksquare',  # ■
+        '\u25a1': r'\square',       # □
+        '\u25b3': r'\triangle',     # △
+        '\u25bd': r'\bigtriangledown', # ▽
+        '\u2605': r'\star',         # ★
+        '\u2606': r'\ast',          # ☆
+        '\u2a7d': r'\leqslant',     # ⩽
+        '\u2a7e': r'\geqslant',     # ⩾
+    }
+    for unicode_char, latex_cmd in replacements.items():
+        # 如果替换后LaTeX命令后面紧跟字母，需要添加空格分隔
+        # 用 lambda 避免替换字符串中的反斜杠被当作正则转义
+        formula = re.sub(
+            re.escape(unicode_char) + r'(?=[a-zA-Z])',
+            lambda m: latex_cmd + ' ',
+            formula
+        )
+        formula = formula.replace(unicode_char, latex_cmd)
+    # 特殊处理 √: \sqrt 后面需要 {}
+    formula = re.sub(r'\\sqrt\s*([^{])', r'\\sqrt{\1}', formula)
+    # 移除零宽空格 (U+200B)
+    formula = formula.replace('\u200b', '')
+    return formula
+
+
 def _process_formula(formula, is_display):
     """
     根据公式内容决定如何包裹。
@@ -90,6 +180,7 @@ def _process_formula(formula, is_display):
     返回替换字符串。
     """
     formula = formula.strip()
+    formula = _replace_unicode_math_symbols(formula)
     if _has_display_math_env(formula):
         # 已含display环境（如eqnarray/align），直接使用
         return f'\n{formula}\n'
@@ -429,6 +520,16 @@ def escape_latex_special(text):
         return f'<<<DMATH{len(math_blocks)-1}>>>'
     text = re.sub(r'\\\[.*?\\\]', save_dmath, text, flags=re.DOTALL)
 
+    # 保护独立数学环境（eqnarray/align/gather/multline/flalign/alignat）
+    # 这些环境本身已是数学模式，其中的 & _ ^ 等不应被转义
+    def save_dispenv(m):
+        math_blocks.append(m.group(0))
+        return f'<<<DISPENV{len(math_blocks)-1}>>>'
+    text = re.sub(
+        r'\\begin\{(eqnarray|align|gather|multline|flalign|alignat)\*?\}.*?\\end\{\1\*?\}',
+        save_dispenv, text, flags=re.DOTALL
+    )
+
     def save_imath(m):
         math_blocks.append(m.group(0))
         return f'<<<IMATH{len(math_blocks)-1}>>>'
@@ -457,6 +558,7 @@ def escape_latex_special(text):
     for i, block in enumerate(math_blocks):
         text = text.replace(f'<<<DMATH{i}>>>', block)
         text = text.replace(f'<<<IMATH{i}>>>', block)
+        text = text.replace(f'<<<DISPENV{i}>>>', block)
         text = text.replace(f'<<<VERB{i}>>>', block)
         text = text.replace(f'<<<FIG{i}>>>', block)
         text = text.replace(f'<<<INC{i}>>>', block)
