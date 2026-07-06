@@ -156,6 +156,20 @@ def _replace_unicode_math_symbols(formula):
         '\u2606': r'\ast',          # ☆
         '\u2a7d': r'\leqslant',     # ⩽
         '\u2a7e': r'\geqslant',     # ⩾
+        # 全角符号替换为半角（数学模式中无法显示全角符号）
+        '\uff08': '(',              # （
+        '\uff09': ')',              # ）
+        '\uff0c': ',',              # ，
+        '\uff1a': ':',              # ：
+        '\uff1b': ';',              # ；
+        '\uff1d': '=',              # ＝
+        '\uff0b': '+',              # ＋
+        '\uff0d': '-',              # －
+        '\uff5b': '{',              # ｛
+        '\uff5d': '}',              # ｝
+        '\uff3b': '[',              # ［
+        '\uff3d': ']',              # ］
+        '\uff5c': '|',              # ｜
     }
     for unicode_char, latex_cmd in replacements.items():
         # 如果替换后LaTeX命令后面紧跟字母，需要添加空格分隔

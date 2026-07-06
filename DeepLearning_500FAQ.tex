@@ -216,7 +216,7 @@ $\displaystyle \Vert A\Vert_2=\sqrt{\lambda_{max}(A^T A)}$
 其中， $\lambda_{max}(A^T A)$ 为 $A^T A$ 的特征值绝对值的最大值。
 
 \begin{itemize}
-\item \textbf{矩阵的无穷范数（行范数）}：矩阵的每一行上的元素绝对值先求和，再从中取个最大的，（行和最大），上述矩阵$A$的行范数先得到$[6；16]$，再取最大的最终结果就是：16。
+\item \textbf{矩阵的无穷范数（行范数）}：矩阵的每一行上的元素绝对值先求和，再从中取个最大的，（行和最大），上述矩阵$A$的行范数先得到$[6;16]$，再取最大的最终结果就是：16。
 
 
 \begin{adjustbox}{max width=\textwidth,center}
@@ -542,7 +542,7 @@ $A$
 
 \textbf{穷举法}：已知其中一个是女孩，那么样本空间为男女，女女，女男，则另外一个仍然是女生的概率就是1/3。
 
-\textbf{条件概率法}：$P(\text{女}|\text{女})=P(\text{女女})/P(\text{女})$,夫妻有两个小孩，那么它的样本空间为女女，男女，女男，男男，则$P(\text{女女})$为1/4，$P\text{（女）}= 1-P(\text{男男})=3/4$,所以最后$1/3$。
+\textbf{条件概率法}：$P(\text{女}|\text{女})=P(\text{女女})/P(\text{女})$,夫妻有两个小孩，那么它的样本空间为女女，男女，女男，男男，则$P(\text{女女})$为1/4，$P(\text{女})= 1-P(\text{男男})=3/4$,所以最后$1/3$。
 
 这里大家可能会误解，男女和女男是同一种情况，但实际上类似姐弟和兄妹是不同情况。
 
@@ -708,7 +708,7 @@ $\displaystyle N(x;\mu,\beta^{-1})=\sqrt{\frac{\beta}{2\pi}}exp\left(-\frac{1}{2
 \end{adjustbox}
 
 
-其中，$\beta=\frac{1}{\sigma^2}$通过参数$\beta\in（0，\infty）$来控制分布精度。
+其中，$\beta=\frac{1}{\sigma^2}$通过参数$\beta\in(0,\infty)$来控制分布精度。
 
 
 \subsection{1.5.3 何时采用正态分布}
@@ -1417,7 +1417,7 @@ PR曲线是Precision Recall Curve的简称，描述的是precision和recall之�
 线性回归与逻辑回归的区别如下描述：
 
 
-（1）线性回归的样本的输出，都是连续值，$ y\in (-\infty ,+\infty )$\text{，而逻辑回归中}$y\in (0,1)$，只能取0和1。
+（1）线性回归的样本的输出，都是连续值，$ y\in (-\infty ,+\infty )$,\text{而逻辑回归中}$y\in (0,1)$，只能取0和1。
 
 
 （2）对于拟合函数也有本质上的差别：
@@ -1429,7 +1429,7 @@ PR曲线是Precision Recall Curve的简称，描述的是precision和recall之�
 那么，为什么要以1类样本的概率进行拟合呢，为什么可以这样拟合呢？ $\theta ^{T}x=0$就相当于是1类和0类的决策边界：
 
 
-当$\theta ^{T}x>0$，则y>0.5；若$\theta ^{T}x\rightarrow +\infty $\text{，则}$y \rightarrow 1 $，即y为1类; 当$\theta ^{T}x<0$，则y<0.5；若$\theta ^{T}x\rightarrow -\infty $\text{，则}$y \rightarrow 0 $，即y为0类; 这个时候就能看出区别，在线性回归中$\theta ^{T}x$为预测值的拟合函数；而在逻辑回归中$\theta ^{T}x$为决策边界。下表2-3为线性回归和逻辑回归的区别。
+当$\theta ^{T}x>0$，则y>0.5；若$\theta ^{T}x\rightarrow +\infty $,\text{则}$y \rightarrow 1 $，即y为1类; 当$\theta ^{T}x<0$，则y<0.5；若$\theta ^{T}x\rightarrow -\infty $,\text{则}$y \rightarrow 0 $，即y为0类; 这个时候就能看出区别，在线性回归中$\theta ^{T}x$为预测值的拟合函数；而在逻辑回归中$\theta ^{T}x$为决策边界。下表2-3为线性回归和逻辑回归的区别。
 
 
 表2-3 线性回归和逻辑回归的区别
@@ -1584,7 +1584,7 @@ $\displaystyle J = -\frac{1}{n}\sum_x[y\ln a + (1-y)\ln{(1-a)}]$
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle \frac{\partial J}{\partial w_j}=\frac{1}{n}\sum_{x}x_j(\sigma{(z)}-y)\;，
+$\displaystyle \frac{\partial J}{\partial w_j}=\frac{1}{n}\sum_{x}x_j(\sigma{(z)}-y)\;,
 \frac{\partial J}{\partial b}=\frac{1}{n}\sum_{x}(\sigma{(z)}-y)$
 \end{adjustbox}
 
@@ -1627,7 +1627,7 @@ $\displaystyle \frac{\partial J}{\partial w_j}=\frac{1}{n}\sum_{x}x_j(\sigma{(z)
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle \frac{\partial J}{\partial w_j}=\frac{1}{n}\sum_{x}x_j(\sigma{(z)}-y)\;，
+$\displaystyle \frac{\partial J}{\partial w_j}=\frac{1}{n}\sum_{x}x_j(\sigma{(z)}-y)\;,
 \frac{\partial J}{\partial b}=\frac{1}{n}\sum_{x}(\sigma{(z)}-y)$
 \end{adjustbox}
 
@@ -2018,7 +2018,7 @@ $\displaystyle J(\theta_0,\theta_1,...,\theta_n)=\frac{1}{2m}\sum^{m}_{j=0}(h_\t
 
 （2）相关参数初始化。
 
- 主要初始化${\theta}_i$、算法迭代步长${\alpha} $\text{、终止距离}${\zeta} $\text{。初始化时可以根据经验初始化，即}${\theta} $\text{初始化为}0\text{，步长}${\alpha} $\text{初始化为}1\text{。当前步长记为}${\varphi}_i $。当然，也可随机初始化。
+ 主要初始化${\theta}_i$、算法迭代步长${\alpha} $\text{、终止距离}${\zeta} $\text{。初始化时可以根据经验初始化},\text{即}${\theta} $\text{初始化为}0,\text{步长}${\alpha} $\text{初始化为}1\text{。当前步长记为}${\varphi}_i $。当然，也可随机初始化。
 
 
 （3）迭代计算。
@@ -2278,7 +2278,7 @@ LDA分类思想简单总结如下：
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle u_j = \frac{1}{N_j} \sum_{\boldsymbol{x}\epsilon X_j}\boldsymbol{x}(j=0,1)， 
+$\displaystyle u_j = \frac{1}{N_j} \sum_{\boldsymbol{x}\epsilon X_j}\boldsymbol{x}(j=0,1), 
 \sum_j = \sum_{\boldsymbol{x}\epsilon X_j}(\boldsymbol{x}-u_j)(\boldsymbol{x}-u_j)^T(j=0,1)$
 \end{adjustbox}
 
@@ -4023,69 +4023,69 @@ $c_{i}$
 然后，为每个属性估计条件概率（这里，对于连续属性，假定它们服从正态分布）
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{青绿}|\text{是}}=P\text{（色泽}=\text{青绿}|\text{好瓜}=\text{是）}=\frac{3}{8}=0.375$
+$\displaystyle P_{\text{青绿}|\text{是}}=P(\text{色泽}=\text{青绿}|\text{好瓜}=\text{是})=\frac{3}{8}=0.375$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{青绿}|\text{否}}=P\text{（色泽}=\text{青绿}|\text{好瓜}=\text{否）}=\frac{3}{9}\approx0.333$
+$\displaystyle P_{\text{青绿}|\text{否}}=P(\text{色泽}=\text{青绿}|\text{好瓜}=\text{否})=\frac{3}{9}\approx0.333$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{蜷缩}|\text{是}}=P\text{（根蒂}=\text{蜷缩}|\text{好瓜}=\text{是）}=\frac{5}{8}=0.625$
+$\displaystyle P_{\text{蜷缩}|\text{是}}=P(\text{根蒂}=\text{蜷缩}|\text{好瓜}=\text{是})=\frac{5}{8}=0.625$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{蜷缩}|\text{否}}=P\text{（根蒂}=\text{蜷缩}|\text{好瓜}=\text{否）}=\frac{3}{9}=0.333$
+$\displaystyle P_{\text{蜷缩}|\text{否}}=P(\text{根蒂}=\text{蜷缩}|\text{好瓜}=\text{否})=\frac{3}{9}=0.333$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{浊响}|\text{是}}=P\text{（敲声}=\text{浊响}|\text{好瓜}=\text{是）}=\frac{6}{8}=0.750$
+$\displaystyle P_{\text{浊响}|\text{是}}=P(\text{敲声}=\text{浊响}|\text{好瓜}=\text{是})=\frac{6}{8}=0.750$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{浊响}|\text{否}}=P\text{（敲声}=\text{浊响}|\text{好瓜}=\text{否）}=\frac{4}{9}\approx 0.444$
+$\displaystyle P_{\text{浊响}|\text{否}}=P(\text{敲声}=\text{浊响}|\text{好瓜}=\text{否})=\frac{4}{9}\approx 0.444$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{清晰}|\text{是}}=P\text{（纹理}=\text{清晰}|\text{好瓜}=\text{是）}=\frac{7}{8}= 0.875$
+$\displaystyle P_{\text{清晰}|\text{是}}=P(\text{纹理}=\text{清晰}|\text{好瓜}=\text{是})=\frac{7}{8}= 0.875$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{清晰}|\text{否}}=P\text{（纹理}=\text{清晰}|\text{好瓜}=\text{否）}=\frac{2}{9}\approx 0.222$
+$\displaystyle P_{\text{清晰}|\text{否}}=P(\text{纹理}=\text{清晰}|\text{好瓜}=\text{否})=\frac{2}{9}\approx 0.222$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{凹陷}|\text{是}}=P\text{（脐部}=\text{凹陷}|\text{好瓜}=\text{是）}=\frac{6}{8}= 0.750$
+$\displaystyle P_{\text{凹陷}|\text{是}}=P(\text{脐部}=\text{凹陷}|\text{好瓜}=\text{是})=\frac{6}{8}= 0.750$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{凹陷}|\text{否}}=P\text{（脐部}=\text{凹陷}|\text{好瓜}=\text{否）}=\frac{2}{9} \approx 0.222$
+$\displaystyle P_{\text{凹陷}|\text{否}}=P(\text{脐部}=\text{凹陷}|\text{好瓜}=\text{否})=\frac{2}{9} \approx 0.222$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{硬滑}|\text{是}}=P\text{（触感}=\text{硬滑}|\text{好瓜}=\text{是）}=\frac{6}{8}= 0.750$
+$\displaystyle P_{\text{硬滑}|\text{是}}=P(\text{触感}=\text{硬滑}|\text{好瓜}=\text{是})=\frac{6}{8}= 0.750$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle P_{\text{硬滑}|\text{否}}=P\text{（触感}=\text{硬滑}|\text{好瓜}=\text{否）}=\frac{6}{9} \approx 0.667$
+$\displaystyle P_{\text{硬滑}|\text{否}}=P(\text{触感}=\text{硬滑}|\text{好瓜}=\text{否})=\frac{6}{9} \approx 0.667$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
 $\displaystyle \begin{gathered}
 \begin{aligned}
-\rho_{\text{密度：}0.697|\text{是}}&=\rho\text{（密度}=0.697|\text{好瓜}=\text{是）}\\&=\frac{1}{\sqrt{2 \pi}\times0.129}exp\left( -\frac{(0.697-0.574)^2}{2\times0.129^2}\right) \approx 1.959
+\rho_{\text{密度}:0.697|\text{是}}&=\rho(\text{密度}=0.697|\text{好瓜}=\text{是})\\&=\frac{1}{\sqrt{2 \pi}\times0.129}exp\left( -\frac{(0.697-0.574)^2}{2\times0.129^2}\right) \approx 1.959
 \end{aligned}
 \end{gathered}$
 \end{adjustbox}
@@ -4094,7 +4094,7 @@ $\displaystyle \begin{gathered}
 \begin{adjustbox}{max width=\textwidth,center}
 $\displaystyle \begin{gathered}
 \begin{aligned}
-\rho_{\text{密度：}0.697|\text{否}}&=\rho\text{（密度}=0.697|\text{好瓜}=\text{否）}\\&=\frac{1}{\sqrt{2 \pi}\times0.195}exp\left( -\frac{(0.697-0.496)^2}{2\times0.195^2}\right) \approx 1.203
+\rho_{\text{密度}:0.697|\text{否}}&=\rho(\text{密度}=0.697|\text{好瓜}=\text{否})\\&=\frac{1}{\sqrt{2 \pi}\times0.195}exp\left( -\frac{(0.697-0.496)^2}{2\times0.195^2}\right) \approx 1.203
 \end{aligned}
 \end{gathered}$
 \end{adjustbox}
@@ -4103,7 +4103,7 @@ $\displaystyle \begin{gathered}
 \begin{adjustbox}{max width=\textwidth,center}
 $\displaystyle \begin{gathered}
 \begin{aligned}
-\rho_{\text{含糖：}0.460|\text{是}}&=\rho\text{（密度}=0.460|\text{好瓜}=\text{是）}\\&=\frac{1}{\sqrt{2 \pi}\times0.101}exp\left( -\frac{(0.460-0.279)^2}{2\times0.101^2}\right) \approx 0.788
+\rho_{\text{含糖}:0.460|\text{是}}&=\rho(\text{密度}=0.460|\text{好瓜}=\text{是})\\&=\frac{1}{\sqrt{2 \pi}\times0.101}exp\left( -\frac{(0.460-0.279)^2}{2\times0.101^2}\right) \approx 0.788
 \end{aligned}
 \end{gathered}$
 \end{adjustbox}
@@ -4112,7 +4112,7 @@ $\displaystyle \begin{gathered}
 \begin{adjustbox}{max width=\textwidth,center}
 $\displaystyle \begin{gathered}
 \begin{aligned}
-\rho_{\text{含糖：}0.460|\text{否}}&=\rho\text{（密度}=0.460|\text{好瓜}=\text{是）}\\&=\frac{1}{\sqrt{2 \pi}\times0.108}exp\left( -\frac{(0.460-0.154)^2}{2\times0.108^2}\right) \approx 0.066
+\rho_{\text{含糖}:0.460|\text{否}}&=\rho(\text{密度}=0.460|\text{好瓜}=\text{是})\\&=\frac{1}{\sqrt{2 \pi}\times0.108}exp\left( -\frac{(0.460-0.154)^2}{2\times0.108^2}\right) \approx 0.066
 \end{aligned}
 \end{gathered}$
 \end{adjustbox}
@@ -4122,9 +4122,9 @@ $\displaystyle \begin{gathered}
 
 \begin{align} 
 P(&\text{好瓜}=\text{是})\times P_{\text{青绿}|\text{是}} \times P_{\text{蜷缩}|\text{是}} \times P_{\text{浊响}|\text{是}} \times P_{\text{清晰}|\text{是}} \times P_{\text{凹陷}|\text{是}}\newline 
-&\times P_{\text{硬滑}|\text{是}} \times p_{\text{密度：}0.697|\text{是}} \times p_{\text{含糖：}0.460|\text{是}} \approx 0.063 \newline\newline 
+&\times P_{\text{硬滑}|\text{是}} \times p_{\text{密度}:0.697|\text{是}} \times p_{\text{含糖}:0.460|\text{是}} \approx 0.063 \newline\newline 
 P(&\text{好瓜}=\text{否})\times P_{\text{青绿}|\text{否}} \times P_{\text{蜷缩}|\text{否}} \times P_{\text{浊响}|\text{否}} \times P_{\text{清晰}|\text{否}} \times P_{\text{凹陷}|\text{否}}\newline 
-&\times P_{\text{硬滑}|\text{否}} \times p_{\text{密度：}0.697|\text{否}} \times p_{\text{含糖：}0.460|\text{否}} \approx 6.80\times 10^{-5} 
+&\times P_{\text{硬滑}|\text{否}} \times p_{\text{密度}:0.697|\text{否}} \times p_{\text{含糖}:0.460|\text{否}} \approx 6.80\times 10^{-5} 
 \end{align}
 
 由于$0.063>6.80\times 10^{-5}$，因此，朴素贝叶斯分类器将测试样本“测1”判别为“好瓜”。
@@ -4227,7 +4227,7 @@ $\displaystyle \sum\limits_{z}Q_i(z^{(i)}) =1$
 综上，可得：
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle Q_i(z^{(i)})  = \frac{P(x^{(i)}， z^{(i)};\theta)}{\sum\limits_{z}P(x^{(i)}, z^{(i)};\theta)} =  \frac{P(x^{(i)}, z^{(i)};\theta)}{P(x^{(i)};\theta)} = P( z^{(i)}|x^{(i)};\theta)$
+$\displaystyle Q_i(z^{(i)})  = \frac{P(x^{(i)}, z^{(i)};\theta)}{\sum\limits_{z}P(x^{(i)}, z^{(i)};\theta)} =  \frac{P(x^{(i)}, z^{(i)};\theta)}{P(x^{(i)};\theta)} = P( z^{(i)}|x^{(i)};\theta)$
 \end{adjustbox}
 
 如果
@@ -4235,7 +4235,7 @@ $Q_i(z^{(i)}) = P( z^{(i)}|x^{(i)};\theta)$
 ，则第(1)式是我们的包含隐藏数据的对数似然的一个下界。如果我们能极大化这个下界，则也在尝试极大化我们的对数似然。即我们需要最大化下式：
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle \arg\max_\theta \sum\limits_{i=1}^m \sum\limits_{z^{(i)}}Q_i(z^{(i)})log\frac{P(x^{(i)}， z^{(i)};\theta)}{Q_i(z^{(i)})}$
+$\displaystyle \arg\max_\theta \sum\limits_{i=1}^m \sum\limits_{z^{(i)}}Q_i(z^{(i)})log\frac{P(x^{(i)}, z^{(i)};\theta)}{Q_i(z^{(i)})}$
 \end{adjustbox}
 
 简化得：
@@ -4752,7 +4752,7 @@ output = \left\{
 \end{adjustbox}
 
 
-假如把感知机想象成一个加权投票机制，比如 3 位评委给一个歌手打分，打分分别为$ 4 $分、$1$ 分、$-3 $\text{分，这}$ 3$ 位评分的权重分别是 $1、3、2$，则该歌手最终得分为 $4 \times 1 + 1 \times 3 + (-3) \times 2 = 1$ 。按照比赛规则，选取的 $threshold$ 为 $3$，说明只有歌手的综合评分大于$ 3$ 时，才可顺利晋级。对照感知机，该选手被淘汰，因为：
+假如把感知机想象成一个加权投票机制，比如 3 位评委给一个歌手打分，打分分别为$ 4 $分、$1$ 分、$-3 $\text{分},\text{这}$ 3$ 位评分的权重分别是 $1、3、2$，则该歌手最终得分为 $4 \times 1 + 1 \times 3 + (-3) \times 2 = 1$ 。按照比赛规则，选取的 $threshold$ 为 $3$，说明只有歌手的综合评分大于$ 3$ 时，才可顺利晋级。对照感知机，该选手被淘汰，因为：
 
 
 \begin{adjustbox}{max width=\textwidth,center}
@@ -5046,10 +5046,10 @@ H_2 = (H_1 - F + 2P)/S + 1
 \end{adjustbox}
 
 
-其中 $ W_2 $\text{，} \text{是卷积后} Feature Map \text{的宽度；}$ W_1 $ 是卷积前图像的宽度；$ F $ 是 filter 的宽度；$ P $ 是 Zero Padding 数量，Zero Padding 是指在原始图像周围补几圈 $0$，如果 $P$ 的值是 $1$，那么就补 $1$ 圈 $0$；$S$ 是步幅；$ H_2 $ 卷积后 Feature Map 的高度；$ H_1 $ 是卷积前图像的宽度。
+其中 $ W_2 $, \text{是卷积后} Feature Map \text{的宽度};$ W_1 $ 是卷积前图像的宽度；$ F $ 是 filter 的宽度；$ P $ 是 Zero Padding 数量，Zero Padding 是指在原始图像周围补几圈 $0$，如果 $P$ 的值是 $1$，那么就补 $1$ 圈 $0$；$S$ 是步幅；$ H_2 $ 卷积后 Feature Map 的高度；$ H_1 $ 是卷积前图像的宽度。
 
 
-举例：假设图像宽度 $ W_1 = 5 $，filter 宽度 $ F=3 $，Zero Padding $ P=0 $，步幅 $ S=2 $，$ Z $ 则
+举例：假设图像宽度 $ W_1 = 5 $，filter 宽度 $ F=3 $，Zero Padding $ P=0 $，步幅 $ S=2 $,$ Z $ 则
 
 
 
@@ -5126,7 +5126,7 @@ Pooling 层主要的作用是下采样，通过去掉 Feature Map 中不重要�
 \includegraphics[width=0.85\textwidth]{tex_images/img_0069.png}
 \end{figure}
 
-输入层包含神经元 $ i_1, i_2 $，偏置 $ b_1 $；隐含层包含神经元 $ h_1, h_2 $，偏置 $ b_2 $，输出层为 $ o_1, o_2 $，$ w_i $ 为层与层之间连接的权重，激活函数为 $sigmoid$ 函数。对以上参数取初始值，如下图所示：
+输入层包含神经元 $ i_1, i_2 $，偏置 $ b_1 $；隐含层包含神经元 $ h_1, h_2 $，偏置 $ b_2 $，输出层为 $ o_1, o_2 $,$ w_i $ 为层与层之间连接的权重，激活函数为 $sigmoid$ 函数。对以上参数取初始值，如下图所示：
 
 \begin{figure}[H]
 \centering
@@ -5755,8 +5755,8 @@ $\displaystyle b_{x,y}^i = a_{x,y}^i / (k + \alpha \sum_{j=max(0, i-n/2)}^{min(N
 \begin{enumerate}
 \item $ a_{x,y}^i $ 表示在这个输出结构中的一个位置 $ [a,b,c,d] $，可以理解成在某一张图中的某一个通道下的某个高度和某个宽度位置的点，即第 $ a $ 张图的第 $ d $ 个通道下的高度为b宽度为c的点。
 \item $ N $：论文公式中的 $ N $ 表示通道数 (channel)。
-\item $ a $，$ n/2 $， $ k $ 分别表示函数中的 input,depth\_radius,bias。参数 $ k, n, \alpha, \beta $ 都是超参数，一般设置 $ k=2, n=5, \alpha=1*e-4, \beta=0.75 $
-\item $ \sum $：$ \sum $ 叠加的方向是沿着通道方向的，即每个点值的平方和是沿着 $ a $ 中的第 3 维 channel 方向的，也就是一个点同方向的前面 $ n/2 $ 个通道（最小为第 $ 0 $ 个通道）和后 $ n/2 $ 个通道（最大为第 $ d-1 $ 个通道）的点的平方和(共 $ n+1 $ 个点)。而函数的英文注解中也说明了把 input 当成是 $ d $ 个 3 维的矩阵，说白了就是把 input 的通道数当作 3 维矩阵的个数，叠加的方向也是在通道方向。
+\item $ a $,$ n/2 $， $ k $ 分别表示函数中的 input,depth\_radius,bias。参数 $ k, n, \alpha, \beta $ 都是超参数，一般设置 $ k=2, n=5, \alpha=1*e-4, \beta=0.75 $
+\item $ \sum $:$ \sum $ 叠加的方向是沿着通道方向的，即每个点值的平方和是沿着 $ a $ 中的第 3 维 channel 方向的，也就是一个点同方向的前面 $ n/2 $ 个通道（最小为第 $ 0 $ 个通道）和后 $ n/2 $ 个通道（最大为第 $ d-1 $ 个通道）的点的平方和(共 $ n+1 $ 个点)。而函数的英文注解中也说明了把 input 当成是 $ d $ 个 3 维的矩阵，说白了就是把 input 的通道数当作 3 维矩阵的个数，叠加的方向也是在通道方向。
 \end{enumerate}
 
 简单的示意图如下：
@@ -6474,7 +6474,7 @@ FeatureMap
 \subsection{4.2.1 模型介绍}
 
 
-AlexNet是由$Alex$ $Krizhevsky $\text{提出的首个应用于图像分类的深层卷积神经网络，该网络在}2012\text{年}ILSVRC\text{（}ImageNet Large Scale Visual Recognition Competition\text{）图像分类竞赛中以}15.3\%\text{的}top-5\text{测试错误率赢得第一名}$^{[2]}$。AlexNet使用GPU代替CPU进行运算，使得在可接受的时间范围内模型结构能够更加复杂，它的出现证明了深层卷积神经网络在复杂模型下的有效性，使CNN在计算机视觉中流行开来，直接或间接地引发了深度学习的热潮。
+AlexNet是由$Alex$ $Krizhevsky $\text{提出的首个应用于图像分类的深层卷积神经网络},\text{该网络在}2012\text{年}ILSVRC( ImageNet Large Scale Visual Recognition Competition)\text{图像分类竞赛中以}15.3\%\text{的}top-5\text{测试错误率赢得第一名}$^{[2]}$。AlexNet使用GPU代替CPU进行运算，使得在可接受的时间范围内模型结构能够更加复杂，它的出现证明了深层卷积神经网络在复杂模型下的有效性，使CNN在计算机视觉中流行开来，直接或间接地引发了深度学习的热潮。
 
 
 \subsection{4.2.2 模型结构}
@@ -7885,7 +7885,7 @@ N vs M & \includegraphics[width=0.9\linewidth]{tex_images/img_0165.jpg} & 1、�
 \includegraphics[width=0.85\textwidth]{tex_images/img_0168.jpg}
 \end{figure}
 
-在Encoder中，$h_1,h_2,h_3,h_4$分别代表“我”，“爱”，“中”，“国”所代表信息。翻译的过程中，$c_1$会选择和“我”最相关的上下午信息，如上图所示，会优先选择$a_{11}$，以此类推，$c_2$会优先选择相关性较大的$a_{22}$，$c_3$会优先选择相关性较大的$a_{33}，a_{34}$，这就是attention机制。
+在Encoder中，$h_1,h_2,h_3,h_4$分别代表“我”，“爱”，“中”，“国”所代表信息。翻译的过程中，$c_1$会选择和“我”最相关的上下午信息，如上图所示，会优先选择$a_{11}$，以此类推，$c_2$会优先选择相关性较大的$a_{22}$，$c_3$会优先选择相关性较大的$a_{33}, a_{34}$，这就是attention机制。
 
 
 \section{6.3 RNNs典型特点？}
@@ -8433,7 +8433,7 @@ GRUs是一般的RNNs的变型版本，其主要是从以下两个方面进行改
 CW-RNNs是RNNs的改良版本，其使用时钟频率来驱动。它将隐藏层分为几个块(组，Group/Module)，每一组按照自己规定的时钟频率对输入进行处理。为了降低RNNs的复杂度，CW-RNNs减少了参数数量，并且提高了网络性能，加速网络训练。CW-RNNs通过不同隐藏层模块在不同时钟频率下工作来解决长时依赖问题。将时钟时间进行离散化，不同的隐藏层组将在不同时刻进行工作。因此，所有的隐藏层组在每一步不会全部同时工作，这样便会加快网络的训练。并且，时钟周期小组的神经元不会连接到时钟周期大组的神经元，只允许周期大的神经元连接到周期小的(组与组之间的连接以及信息传递是有向的)。周期大的速度慢，周期小的速度快，因此是速度慢的神经元连速度快的神经元，反之则不成立。
 
 
-CW-RNNs与SRNs网络结构类似，也包括输入层(Input)、隐藏层(Hidden)、输出层(Output)，它们之间存在前向连接，输入层到隐藏层连接，隐藏层到输出层连接。但是与SRN不同的是，隐藏层中的神经元会被划分为若干个组，设为$g$，每一组中的神经元个数相同，设为$k$，并为每一个组分配一个时钟周期$T_i\epsilon\{T_1,T_2,...,T_g\}$，每一组中的所有神经元都是全连接，但是组$j$到组$i$的循环连接则需要满足$T_j$大于$T_i$。如下图所示，将这些组按照时钟周期递增从左到右进行排序，即$T_1<T_2<...<T_g$，那么连接便是从右到左。例如：隐藏层共有256个节点，分为四组，周期分别是[1,2,4,8]，那么每个隐藏层组256/4=64个节点，第一组隐藏层与隐藏层的连接矩阵为64$\times$64\text{的矩阵，第二层的矩阵则为}64$\times$128\text{矩阵，第三组为}64$\times$(3$\times$64)=64$\times$192\text{矩阵，第四组为}64$\times$(4$\times$64)=64$\times$256矩阵。这就解释了上一段中速度慢的组连接到速度快的组，反之则不成立。
+CW-RNNs与SRNs网络结构类似，也包括输入层(Input)、隐藏层(Hidden)、输出层(Output)，它们之间存在前向连接，输入层到隐藏层连接，隐藏层到输出层连接。但是与SRN不同的是，隐藏层中的神经元会被划分为若干个组，设为$g$，每一组中的神经元个数相同，设为$k$，并为每一个组分配一个时钟周期$T_i\epsilon\{T_1,T_2,...,T_g\}$，每一组中的所有神经元都是全连接，但是组$j$到组$i$的循环连接则需要满足$T_j$大于$T_i$。如下图所示，将这些组按照时钟周期递增从左到右进行排序，即$T_1<T_2<...<T_g$，那么连接便是从右到左。例如：隐藏层共有256个节点，分为四组，周期分别是[1,2,4,8]，那么每个隐藏层组256/4=64个节点，第一组隐藏层与隐藏层的连接矩阵为64$\times$64\text{的矩阵},\text{第二层的矩阵则为}64$\times$128\text{矩阵},\text{第三组为}64$\times$(3$\times$64)=64$\times$192\text{矩阵},\text{第四组为}64$\times$(4$\times$64)=64$\times$256矩阵。这就解释了上一段中速度慢的组连接到速度快的组，反之则不成立。
 
 
 \textbf{CW-RNNs的网络结构如下图所示}：
@@ -8752,7 +8752,7 @@ Mini-batch discrimination在判别器的中间层建立一个mini-batch layer用
 $\displaystyle IS(P_g)=e^{E_{x\sim P_g}[KL(p_M(y|x)\Vert{p_M(y)})]}$
 \end{adjustbox}
 
-根据前面分析，如果是一个训练良好的GAN，$p_M(y|x)$趋近于脉冲分布，$p_M(y)$趋近于均匀分布。二者KL散度会很大。Inception Score自然就高。实际实验表明，Inception Score和人的主观判别趋向一致。IS的计算没有用到真实数据，具体值取决于模型M的选择
+根据前面分析,如果是一个训练良好的GAN,$p_M(y|x)$趋近于脉冲分布,$p_M(y)$趋近于均匀分布。二者KL散度会很大。Inception Score自然就高。实际实验表明, Inception Score和人的主观判别趋向一致。IS的计算没有用到真实数据,具体值取决于模型M的选择
 
 根据前面分析，如果是一个训练良好的GAN，
 $p_M(y|x)$
@@ -9015,9 +9015,9 @@ $\displaystyle L={\rm E}_{x\sim{p_{data}}(x)}[f_w(x)] - {\rm E}_{x\sim{p_g}(x)}[
 
 \begin{adjustbox}{max width=\textwidth,center}
 $\displaystyle L=-{\rm E}_{x\sim{p_{data}}(x)}[f_w(x)] + {\rm E}_{x\sim{p_g}(x)}[f_w(x)]+\lambda{\rm E}_{x\sim{p_x}(x)}[\lVert\nabla_x(D(x))\rVert_p-1]^2
-\text{由于上式是对每一个梯度进行惩罚，所以不适合使用}BN\text{，因为它会引入同个}batch\text{中不同样本的相互依赖关系。如果需要的话，可以选择}Layer Normalization\text{。实际训练过程中，就可以通过}Wasserstein\text{距离来度量模型收敛程度了：}
+\text{由于上式是对每一个梯度进行惩罚},\text{所以不适合使用}BN,\text{因为它会引入同个}batch\text{中不同样本的相互依赖关系。如果需要的话},\text{可以选择}Layer Normalization\text{。实际训练过程中},\text{就可以通过}Wasserstein\text{距离来度量模型收敛程度了}:
 [\text{图片}: ./img/ch7/Wass%E8%B7%9D%E7%A6%BB%E9%9A%8F%E8%BF%AD%E4%BB%A3%E6%AC%A1%E6%95%B0%E5%8F%98%E5%8C%96.png]
-\text{上图纵坐标是}Wasserstein\text{距离，横坐标是迭代次数。可以看出，随着迭代的进行，}Wasserstein\text{距离趋于收敛，生成图像也趋于稳定。}$
+\text{上图纵坐标是}Wasserstein\text{距离},\text{横坐标是迭代次数。可以看出},\text{随着迭代的进行}, Wasserstein\text{距离趋于收敛},\text{生成图像也趋于稳定。}$
 \end{adjustbox}
 
 由于上式是对每一个梯度进行惩罚，所以不适合使用BN，因为它会引入同个batch中不同样本的相互依赖关系。如果需要的话，可以选择Layer Normalization。实际训练过程中，就可以通过Wasserstein距离来度量模型收敛程度了：
@@ -10793,7 +10793,7 @@ NMS改进版本有很多，最原始的NMS就是判断两个框的交集，如�
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle （x-{x_nw}/{s_n},y-{y_nh}/{s_n},{w}/{s_n},{h}/{s_n}）$
+$\displaystyle ( x-{x_nw}/{s_n},y-{y_nh}/{s_n},{w}/{s_n},{h}/{s_n})$
 \end{adjustbox}
 
 这项工作中，我们有
@@ -10801,17 +10801,17 @@ $N=5\times3\times3=45$
 种模式。偏移向量三个参数包括以下值：
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle Sn：(0.83,0.91,1.0,1.10,1.21)$
+$\displaystyle Sn:(0.83,0.91,1.0,1.10,1.21)$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle Xn：(-0.17,0,0.17)$
+$\displaystyle Xn:(-0.17,0,0.17)$
 \end{adjustbox}
 
 
 \begin{adjustbox}{max width=\textwidth,center}
-$\displaystyle Yn：(-0.17,0,0.17)$
+$\displaystyle Yn:(-0.17,0,0.17)$
 \end{adjustbox}
 
 
